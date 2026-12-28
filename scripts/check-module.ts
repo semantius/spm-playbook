@@ -20,7 +20,7 @@ import { spawnSync } from "node:child_process";
 
 const MODULE_NAME = "Strategic Portfolio Management";
 const MODULE_SLUG = "spm";
-const KEY_ENTITIES: string[] = ["Portfolio","Project","Department","Milestone","Strategic Goal","Project Request","Project Risk","Resource Allocation","Employee","Resource Role","Project Phase","Project Issue","Project Template","Template Milestone","Project Score","Scoring Criterion","Actual Cost","Fiscal Period","Project Budget Line","Business Case","Key Result","Key Result Update","Portfolio Decision","Portfolio Review","Program","Project Team Member","Time Entry"];
+const KEY_ENTITIES: string[] = ["Portfolios","Projects","Departments","Status Updates","Strategic Goals","Goal Contributions","Milestones","Project Requests","Project Scores","Scoring Criteria","Risks","Budget Lines","Actual Costs","Business Cases","Issues","Portfolio Budgets","Staff Assignments","Employees","Resource Roles","Portfolio Decisions","Portfolio Reviews","Key Result Check-ins","Key Results","Team Allocations","Team Capacities","Teams","Benefit Measurements","Benefits","Project Dependencies","Programs","Gate Reviews","Stage Gates","Change Requests"];
 
 type Module = { id: number; module_name: string; module_slug: string };
 type Entity = {

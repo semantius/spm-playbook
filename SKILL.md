@@ -3,12 +3,13 @@ name: spm-playbook
 description: >-
   Build a free Strategic Portfolio Management (SPM) module on Semantius. Use
   for requests to build an SPM, project portfolio management, project intake
-  or portfolio planning system, in any wording. Typical entities: Portfolio,
-  Project, Department, Milestone, Strategic Goal, Project Request, Project
-  Risk, Resource Allocation, Employee, Resource Role, Project Phase, Project
-  Issue, Project Template, Template Milestone, Project Score, Scoring
-  Criterion. Agent-first system of record: entities, relationships, roles,
-  permissions, rules and business logic, from a data model driven by metadata.
+  or portfolio planning system, in any wording. Typical entities: Portfolios,
+  Projects, Departments, Status Updates, Strategic Goals, Goal Contributions,
+  Milestones, Project Requests, Project Scores, Scoring Criteria, Risks,
+  Budget Lines, Actual Costs, Business Cases, Issues, Portfolio Budgets, Staff
+  Assignments, Employees, Resource Roles. Agent-first system of record:
+  entities, relationships, roles, permissions, rules and business logic, from
+  a data model driven by metadata.
 ---
 
 # SPM Playbook
@@ -28,38 +29,39 @@ against the user's instance.
 
 **Core:**
 
-- Project portfolio. Entities: Portfolio, Project, Department. Enums:
-  Project Type.
-- Milestones. Entities: Milestone.
+- Project portfolio. Entities: Portfolios, Projects, Departments. Enums:
+  Investment Category, Project Type.
+- Status updates. Entities: Status Updates.
+- Strategic goals. Entities: Strategic Goals, Goal Contributions.
+- Milestones. Entities: Milestones.
+- Project requests. Entities: Project Requests, Departments. Enums: Request
+  Type.
 
 **Common:**
 
-- Strategic goals. Entities: Strategic Goal.
-- Project requests. Entities: Project Request, Department. Enums: Project
-  Type.
-- Project risks. Entities: Project Risk. Enums: Risk Category.
-- People assignments. Entities: Resource Allocation, Employee, Resource
-  Role.
-- Project phases. Entities: Project Phase.
-- Project issues. Entities: Project Issue.
-- Project templates. Entities: Project Template, Template Milestone,
-  Milestone. Enums: Project Type.
-- Scoring and ranking. Entities: Project Score, Scoring Criterion.
+- Project scoring. Entities: Project Scores, Scoring Criteria, Project
+  Requests.
+- Risks. Entities: Risks. Enums: Risk Category.
+- Project budgets. Entities: Budget Lines. Enums: Cost Category.
+- Actual costs. Entities: Actual Costs, Budget Lines. Enums: Cost Category.
+- Business cases. Entities: Business Cases, Project Requests.
+- Issues. Entities: Issues.
+- Portfolio budgets. Entities: Portfolio Budgets, Budget Lines, Portfolios.
+- Staff assignments. Entities: Staff Assignments, Employees, Resource Roles.
 
 **Also available:**
 
-- Actual costs. Entities: Actual Cost, Fiscal Period, Project Budget Line.
-  Enums: Cost Category.
-- Project budgets. Entities: Project Budget Line, Fiscal Period. Enums: Cost
-  Category.
-- Business cases. Entities: Business Case, Project Request.
-- Goal measurement. Entities: Key Result, Key Result Update, Strategic Goal.
-- Portfolio reviews. Entities: Portfolio Decision, Portfolio Review,
-  Portfolio.
-- Programs. Entities: Program.
-- Project team roles. Entities: Project Team Member, Employee. Enums:
-  Project Role.
-- Time tracking. Entities: Time Entry, Employee.
+- Portfolio reviews. Entities: Portfolio Decisions, Portfolio Reviews,
+  Portfolios.
+- Key results. Entities: Key Result Check-ins, Key Results, Strategic Goals.
+- Team capacity planning. Entities: Team Allocations, Team Capacities,
+  Teams.
+- Benefits tracking. Entities: Benefit Measurements, Benefits. Enums:
+  Benefit Type.
+- Project dependencies. Entities: Project Dependencies.
+- Programs. Entities: Programs.
+- Stage gate reviews. Entities: Gate Reviews, Stage Gates.
+- Change requests. Entities: Change Requests.
 
 **On request:**
 
@@ -68,54 +70,49 @@ the user that they exist. Show the whole list when the user wants to see it.
 When the user asks for one, in the initial request or later, build it with
 these entities as the starting point. Reuse the ones the module already has.
 
-- Portfolio funding. Entities: Fiscal Period, Portfolio, Portfolio Budget,
-  Project Budget Line.
-- Project dependencies. Entities: Project Dependency.
-- Approvals by several people. Entities: Approval, Project Request.
-- Capacity planning by role. Entities: Resource Role, Role Capacity, Role
-  Demand.
-- Contractors and unfilled positions in planning. Entities: Resource,
-  Resource Allocation, Resource Role.
-- Idea collection. Entities: Idea, Project Request.
-- Plan baselines. Entities: Project Baseline.
-- Stage gates. Entities: Gate, Gate Review.
-- Strategic themes. Entities: Strategic Goal, Strategic Theme.
-- Team capacity planning. Entities: Team, Team Allocation, Team Capacity.
-- Team members. Entities: Employee, Team, Team Member.
-- Cost forecasts. Entities: Actual Cost, Cost Forecast, Fiscal Period,
-  Project Budget Line.
-- Project change requests. Entities: Project Change Request.
-- Labor rates. Entities: Employee, Labor Rate, Resource Role, Time Entry.
-- Project deliverables. Entities: Project Deliverable.
-- Planned absences. Entities: Absence, Employee, Resource Allocation.
-- Working calendars. Entities: Employee, Resource Allocation, Work
-  Calendar.
-- Actions against risks. Entities: Project Risk, Risk Response Action.
-- Approvals in a fixed order. Entities: Approval, Approval Step, Project
-  Request.
-- Benefits tracking. Entities: Benefit, Benefit Measurement.
-- Business case figures by year. Entities: Business Case, Business Case
-  Estimate, Project Request.
-- Customer projects. Entities: Customer.
-- Goal contributions. Entities: Goal Contribution, Strategic Goal.
-- Lessons learned. Entities: Lesson Learned.
-- Portfolio decision log. Entities: Portfolio, Portfolio Decision.
-- Portfolio scenarios. Entities: Portfolio, Portfolio Scenario, Scenario
-  Project.
-- Project decisions. Entities: Project Decision.
-- Resource requests. Entities: Employee, Resource Request, Resource Role.
-- Strategic plans. Entities: Strategic Goal, Strategic Plan.
-- Team booking. Entities: Team, Team Allocation.
-- Time categories. Entities: Employee, Time Entry.
-- Timesheet approval. Entities: Employee, Time Entry, Timesheet.
-- Skills matching. Entities: Employee, Employee Skill, Skill.
-- Project stakeholders. Entities: Project Stakeholder.
-- Cost sharing among cost centers. Entities: Cost Center, Project Cost
-  Share.
-- Different scoring models. Entities: Project Score, Scoring Criterion,
-  Scoring Model.
-- Idea voting. Entities: Idea, Idea Vote.
-- Equipment planning. Entities: Equipment, Equipment Booking.
+- Cost forecasts. Entities: Budget Lines, Cost Forecasts.
+- Planning cycles. Entities: Planning Cycles.
+- Portfolio scenarios. Entities: Portfolios, Scenario Projects, Scenarios.
+- Project templates. Entities: Milestones, Project Templates, Template
+  Milestones.
+- Time tracking. Entities: Employees, Time Entries.
+- Project phases. Entities: Project Phases.
+- Labor rates. Entities: Employees, Labor Rates, Resource Roles, Staff
+  Assignments.
+- Request approvals. Entities: Project Requests, Request Approvals.
+- Strategic themes. Entities: Strategic Goals, Strategic Themes.
+- Absences. Entities: Absences, Employees, Staff Assignments.
+- Role capacity planning. Entities: Resource Roles, Role Capacities, Role
+  Demands.
+- Goal contributions. Entities: Goal Contributions, Strategic Goals.
+- Ideas. Entities: Idea Votes, Ideas.
+- Lessons learned. Entities: Lessons Learned.
+- Strategic plans. Entities: Strategic Goals, Strategic Plans.
+- Project baselines. Entities: Project Baselines.
+- Project decisions. Entities: Project Decisions.
+- Resource requests. Entities: Resource Requests, Resource Roles.
+- Budget approvals. Entities: Budget Lines, Project Budget Approvals.
+- Deliverables. Entities: Deliverables.
+- Roadmaps. Entities: Roadmap Items, Roadmaps.
+- Stakeholders. Entities: Stakeholders.
+- Gate checklists. Entities: Gate Criteria, Gate Criteria Results, Gate
+  Reviews, Stage Gates.
+- Skills. Entities: Employee Skills, Employees, Skills.
+- Timesheet approval. Entities: Employees, Time Entries, Timesheets.
+- Initiative funding. Entities: Initiative Funding.
+- Investment mix targets. Entities: Budget Lines, Investment Mix Targets.
+- Products. Entities: Products.
+- Scoring models. Entities: Project Scores, Scoring Criteria, Scoring
+  Models.
+- Closeout reviews. Entities: Closeout Reviews.
+- Customers. Entities: Customers.
+- Funding sources. Entities: Funding Allocations, Funding Sources.
+- Exchange rates. Entities: Budget Lines, Exchange Rates.
+- Baseline milestones. Entities: Baseline Milestones, Milestones, Project
+  Baselines.
+- Fiscal periods. Entities: Budget Lines, Fiscal Periods.
+- Resource pool. Entities: Employees, Resources, Staff Assignments.
+- Team contributions. Entities: Employees, Team Contributions, Teams.
 
 **Related domains:**
 
@@ -124,30 +121,55 @@ with the entities it shares with this playbook. A shared entity may already
 exist on the instance, also under another name: look for it first and link
 to it.
 
-- Project Task Management (Absence, Employee, Skill, Work Calendar)
-- Accounting and Finance (Cost Center, Department, Employee, Fiscal
-  Period)
-- Human Resources (Absence, Cost Center, Department, Employee, Fiscal
-  Period, Skill, Work Calendar)
-- Enterprise Architecture (Department)
-- Procurement (Cost Center, Department, Employee, Fiscal Period)
-- Client Project Billing
-- Product Management
-- Enterprise Risk Management
+- Project execution (Absences, Employees)
+- Finance and accounting (Absences, Customers, Departments, Employees,
+  Exchange Rates, Fiscal Periods, Products)
+- Human resources (Absences, Departments, Employees, Fiscal Periods)
+- Enterprise architecture
+- Procurement (Departments, Exchange Rates, Fiscal Periods)
+- Customer relationship management (Products)
+- Product management (Customers, Products)
 
-Similar products: Meisterplan, OnePlan, Planview AdaptiveWork, Celoxis,
-ServiceNow Strategic Portfolio Management, Triskell, Acuity PPM, Asana,
-Clarity by Broadcom.
+Similar products: Meisterplan, OnePlan, Planview AdaptiveWork, ServiceNow
+Strategic Portfolio Management, Triskell, Acuity PPM, Celoxis, Jira Align.
 
 **Notes (modeling facts the build applies):**
 
-- Project records who approved its funding, when and for how much (financial
-  control and software cost accounting rules).
-- Actual Cost and Time Entry record whether the work is research or software
-  development and whether it was done inside or outside the United States
-  (research tax rules).
-- Actual Cost and Time Entry record the federal contract they belong to, and
-  Actual Cost also its supporting document (federal contract cost rules).
+- Project records the approved amount, who approved it and when (internal
+  control law).
+- Project records the date from which its software costs are capitalized
+  (accounting rules).
+
+**Implementation notes (not part of the build):**
+
+What systems of this kind can do with these entities beyond keeping their
+records, such as exchanging data with another system, the most used first.
+The module works without it, with records entered by hand. A note belongs to
+all the entities it names: when one of them is not built, because the user
+left out its feature or the entity, the note is dropped too. Set none of it
+up during the build, and do not ask about it. Step 5 writes it down for the
+user.
+
+- Progress from the delivery tool (Milestones, Projects): Bring progress
+  and dates of approved projects in from the task tool the delivery team
+  uses.
+- Actual costs from accounting (Actual Costs): Bring the booked costs of
+  each project from the accounting system in on a schedule.
+- People and departments from HR (Departments, Employees): Bring
+  employees, teams and departments in from the HR system or company
+  directory.
+- Approved projects to task tools (Projects): Create an approved project
+  in the task tool of the delivery team.
+- Hours from time tracking (Actual Costs, Staff Assignments): Bring in
+  recorded hours or labor cost per initiative from the time tracking system.
+- Sales opportunities from the CRM system (Project Requests): Bring deals
+  that need a project in from the CRM system as project requests.
+- Best portfolio within limits (Scenario Projects, Scenarios): Calculate
+  which set of projects brings the most value within the limits of money and
+  people.
+- Automatic scheduling of projects (Projects, Scenarios): Calculate start
+  dates for future projects so that the available people can finish them as
+  early as possible.
 
 Requirements, checked first in step 1. Nothing is built before
 they are met. Anything missing is offered together, not one
@@ -221,19 +243,18 @@ up front.
    Then ask upfront: "We recommend a short questionnaire first, so the setup
    fits your company. Or we can implement the common setup now." In the same
    message, tell the user what else is possible: "On request we can also add
-   Portfolio funding, Project dependencies, Approvals by several people,
-   Capacity planning by role, Contractors and unfilled positions in planning
-   and 33 more. Just ask if you want to see the full list." This is
-   information, not a question.
+   Cost forecasts, Planning cycles, Portfolio scenarios, Project templates,
+   Time tracking and 32 more. Just ask if you want to see the full list."
+   This is information, not a question.
 
    If the user chooses the common setup, or gives no preference, include the
-   core features and the common features (Strategic goals, Project requests,
-   Project risks, People assignments, Project phases, Project issues,
-   Project templates, Scoring and ranking), and apply any feature choices
-   already named in the request. Also available features (Actual costs,
-   Project budgets, Business cases, Goal measurement, Portfolio reviews,
-   Programs, Project team roles, Time tracking) are included only when the
-   request or questionnaire chooses them.
+   core features and the common features (Project scoring, Risks, Project
+   budgets, Actual costs, Business cases, Issues, Portfolio budgets, Staff
+   assignments), and apply any feature choices already named in the request.
+   Also available features (Portfolio reviews, Key results, Team capacity
+   planning, Benefits tracking, Project dependencies, Programs, Stage gate
+   reviews, Change requests) are included only when the request or
+   questionnaire chooses them.
 
    If the user chooses the questionnaire, ask which features to include, in
    two messages. The core features are always included and are not listed.
@@ -268,3 +289,20 @@ up front.
    are the headline result and must always be shown. Never omit
    them, paraphrase them, or partially restate them. Never skip
    the verification run that produces them.
+
+   Before that response, write `spm-automations-requirements.md` with the
+   implementation notes whose entities are all in the module now, in the
+   folder you work in, or hand it to the user as a file when there is none.
+   Leave out every note with an entity that was not built. For each one:
+   what has to happen, the entities it works with, how the work is done by
+   hand until then, and what is to be decided (the tool, the connection, how
+   often). Set nothing up and ask nothing. When no note is left, write no
+   file.
+
+   After the counts, tell the user in one sentence where the file is and
+   that the module works without it.
+
+   The user can have any of them set up later, in a separate session, or
+   connect it with a tool such as Zapier. When you are asked to, pick the
+   most direct way the other tool supports: a webhook if it can send its
+   changes, otherwise a schedule for the agent, otherwise a file import.

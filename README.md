@@ -1,8 +1,8 @@
 # SPM Playbook
 
 Free Strategic Portfolio Management (SPM) playbook skill: give it to Meta
-Muse, Grok Bot or Claude Code and your agent builds it for you: Portfolio,
-Project, Department, Milestone, and more.
+Muse, Grok Bot or Claude Code and your agent builds it for you: Portfolios,
+Projects, Departments, Status Updates, and more.
 
 Plan where the organization invests next, balance demand against capacity,
 and track the value every initiative actually delivers. Your agent builds it
@@ -15,18 +15,18 @@ records, rules and permissions are yours.
 ## What you get
 
 A working Strategic Portfolio Management module. The common setup includes
-Project portfolio, Milestones, Strategic goals, Project requests, Project
-risks, People assignments, Project phases, Project issues, Project
-templates, Scoring and ranking.
+Project portfolio, Status updates, Strategic goals, Milestones, Project
+requests, Project scoring, Risks, Project budgets, Actual costs, Business
+cases, Issues, Portfolio budgets, Staff assignments.
 
-Common setup entities: Portfolio, Project, Department, Milestone, Strategic
-Goal, Project Request, Project Risk, Resource Allocation, Employee, Resource
-Role, Project Phase, Project Issue, Project Template, Template Milestone,
-Project Score, Scoring Criterion.
+Common setup entities: Portfolios, Projects, Departments, Status Updates,
+Strategic Goals, Goal Contributions, Milestones, Project Requests, Project
+Scores, Scoring Criteria, Risks, Budget Lines, Actual Costs, Business Cases,
+Issues, Portfolio Budgets, Staff Assignments, Employees, Resource Roles.
 
-Also available in the questionnaire: Actual costs, Project budgets, Business
-cases, Goal measurement, Portfolio reviews, Programs, Project team roles,
-Time tracking.
+Also available in the questionnaire: Portfolio reviews, Key results, Team
+capacity planning, Benefits tracking, Project dependencies, Programs, Stage
+gate reviews, Change requests.
 
 We recommend a short questionnaire first, so the setup fits your
 company. Or your agent can implement the common setup. If a module
