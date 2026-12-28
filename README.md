@@ -4,9 +4,9 @@ Free Strategic Portfolio Management (SPM) playbook skill: give it to Meta
 Muse, Grok Bot or Claude Code and your agent builds it for you: Portfolios,
 Projects, Departments, Status Updates, and more.
 
-Plan where the organization invests next, balance demand against capacity,
-and track the value every initiative actually delivers. Your agent builds it
-as a module on
+Plan where the organization invests next, assign people to the work, and
+track the progress and cost of every initiative. Your agent builds it as a
+module on
 [Semantius](https://www.semantius.com), the agent-first operational
 data platform (free tier, or self-host it and keep your data). No
 per-seat SPM license, no vendor lock-in: the
